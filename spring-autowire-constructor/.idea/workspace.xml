@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3a872ca4-513b-4a33-ba9a-1f28e7523cb0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/spring/example/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/spring/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/spring/example/AppConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/spring/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/spring/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/src/main/java/com/spring/example/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/src/main/java/com/spring/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/src/main/java/com/spring/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/src/main/java/com/spring/example/config/AppConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-field/src/test/java/com/spring/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/src/main/java/com/spring/example/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/src/main/java/com/spring/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/src/main/java/com/spring/example/AppConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/src/main/java/com/spring/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-autowire-setter/src/test/java/com/spring/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/src/main/java/com/spring/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/src/main/java/com/spring/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/src/main/resources/applicationContext.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-bean-lifecycle-xml/src/test/java/com/spring/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/src/main/java/com/spring/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/src/main/java/com/spring/example/AppConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/src/main/java/com/spring/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-annotations/src/test/java/com/spring/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/src/main/java/com/spring/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/src/main/java/com/spring/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/src/main/resources/applicationContext.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-lifecycle-interface-xml/src/test/java/com/spring/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/src/main/java/com/spring/example/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/src/main/java/com/spring/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/src/main/java/com/spring/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/src/main/resources/applicationContext.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byName/src/test/java/com/spring/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/src/main/java/com/spring/example/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/src/main/java/com/spring/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/src/main/java/com/spring/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/src/main/resources/applicationContext.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../spring-xml-autowire-byType/src/test/java/com/spring/example/AppTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="3.5916881803529077E-54" />
+      <entry key="MS500" value="2.4697142804255335E-11" />
+      <entry key="S2" value="0.0036757184095547496" />
+      <entry key="S5" value="0.20682556203961677" />
+      <entry key="S10" value="0.9407001103371965" />
+      <entry key="S30" value="2.9498798438679423" />
+      <entry key="S60" value="4.37198037769998" />
+      <entry key="M2" value="6.006508589447977" />
+      <entry key="M5" value="8.193841513033188" />
+      <entry key="M10" value="9.396504058422254" />
+      <entry key="M15" value="9.879597420972283" />
+      <entry key="M30" value="10.4121166427508" />
+      <entry key="H1" value="10.698738724527923" />
+      <entry key="H2" value="10.847486970084919" />
+      <entry key="H4" value="10.923266155007806" />
+      <entry key="D1" value="10.987144150503672" />
+      <entry key="W1" value="10.998161804697014" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.000071584176284" />
+      <entry key="MS500" value="1.1551563716545747" />
+      <entry key="S2" value="2.0952641012293087" />
+      <entry key="S5" value="3.514154974964832" />
+      <entry key="S10" value="5.162701918248759" />
+      <entry key="S30" value="8.604490379876065" />
+      <entry key="S60" value="11.370295235971996" />
+      <entry key="M2" value="14.726295094740045" />
+      <entry key="M5" value="18.967135140173866" />
+      <entry key="M10" value="21.170116355267993" />
+      <entry key="M15" value="22.034366609195256" />
+      <entry key="M30" value="22.974995099412073" />
+      <entry key="H1" value="23.47641704351368" />
+      <entry key="H2" value="23.73536859822537" />
+      <entry key="H4" value="23.86696539092899" />
+      <entry key="D1" value="23.977726949456223" />
+      <entry key="W1" value="23.996815661507174" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.004910384240819352" />
+      <entry key="MS500" value="0.39144087649526166" />
+      <entry key="S2" value="1.5435773399338357" />
+      <entry key="S5" value="3.2233601351496097" />
+      <entry key="S10" value="5.628032357979212" />
+      <entry key="S30" value="11.187840925674507" />
+      <entry key="S60" value="15.47157880906596" />
+      <entry key="M2" value="20.547056280231487" />
+      <entry key="M5" value="27.061964524262898" />
+      <entry key="M10" value="30.510732418481002" />
+      <entry key="M15" value="31.87503584518213" />
+      <entry key="M30" value="33.36673856033847" />
+      <entry key="H1" value="34.16472671713678" />
+      <entry key="H2" value="34.57757841133436" />
+      <entry key="H4" value="34.78757704973189" />
+      <entry key="D1" value="34.96442645070665" />
+      <entry key="W1" value="34.99491388989627" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MJ3qKg97W7sUgJ8oFHKD8QjjJu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/urvish-soni/Desktop/Lecture/sep-26/spring-workspace",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="App" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.spring.example.App" />
+      <module name="spring-autowire-constructor" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.spring.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.App" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3a872ca4-513b-4a33-ba9a-1f28e7523cb0" name="Changes" comment="" />
+      <created>1795055033886</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795055033886</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
